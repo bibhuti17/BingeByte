@@ -1,5 +1,5 @@
 // create server
-import app from express
+import express from "express"
 
 const app = express()
 
